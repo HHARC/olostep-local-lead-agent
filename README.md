@@ -1,4 +1,4 @@
-# Local Lead Agent
+# Leadsmith: Local Lead Agent
 
 An AI agent that finds local businesses, researches each one, decides how much they need help online, and writes an outreach message about that specific business. Built for the **Agents at Work** hackathon with **[Olostep](https://www.olostep.com)** at the core.
 
