@@ -1,0 +1,13 @@
+{
+  "name": "olostep-local-lead-agent",
+  "version": "1.0.0",
+  "description": "AI agent that finds local businesses, researches them and writes personalised outreach, powered by Olostep",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "cli": "node --env-file-if-exists=.env cli.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
